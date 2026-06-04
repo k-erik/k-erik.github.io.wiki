@@ -1,0 +1,866 @@
+# Malthouse 48 — Renovation Checklist
+
+Checklist for the 50 sqm loft conversion and open-plan ground-floor remodelling.
+
+**Status:** `[ ]` to do · `[x]` complete
+
+## Shell Building Work
+
+*50sqm loft conversion and open plan design*
+
+- [x] Get Architects to design, submit and get approved; get structural design and calculations for the house
+- [x] Prepare the pipes and cables in the loft so they are not in the way of the new beam and joist web
+- [x] Consult a plumber regarding waste pipe routing to leave the bathroom and join the existing stack (resolved)
+- [ ] Finish installing the electricity and ethernet cable into the garage
+  - [ ] Dig electrical cable deeper into the ground
+  - [ ] Install ethernet channels and data cabling to the garage
+- [x] Reroute or disconnect electricity in the ceiling, reroute cable to the garage, and install an extra socket next to the meter from the garage loop
+- [x] Finished my room (Note: damaged during construction, needs repair)
+- [x] Get a builder to build the structural shell for the loft, install beams, and remove walls
+- [x] Reclaim as much material as possible (wood beams, insulation, plasterboard, floorboard, etc.)
+- [ ] Build structural shell for the loft with roof on top (exterior complete) + install necessary steel beams *(nearly done as of June 2nd)*
+  - [x] Build the external leaf up 4 courses
+  - [x] Build up the chimney to 1m above the ridge
+  - [x] Build up and finalize fix of the soil stack
+- [x] Get materials delivered that we have paid for and store in the loft for upcoming work
+  - [x] Floorboards 100%
+  - [x] Pir insulation 100%
+  - [x] Floor insulation 100%
+  - [x] Multifoil 75%
+  - [x] Multifoil Battens 50%
+- [ ] Confirm the shell is watertight and record any as-built changes that affect layout, stairs, insulation, or service routes
+- [ ] Get building control to sign off Skylofts construction before moving on with internal work *(scheduled for the week of June 8th; needed before insulation, partitioning, and closing-up work)*
+
+## Temporary Storage
+- [ ] Set up material storage before major strip-out or bulk deliveries if the garage remains full
+- [ ] Install temporary tent on the drive to store materials — *garage currently unusable because it is completely full.*
+
+## CCTV Setup & Routing
+- [ ] Confirm permanent camera locations and cable routes before insulation, plasterboard, or exterior access is removed.
+- [ ] Remove CCTV cameras from scaffolding
+- [ ] Route and fix CCTV cabling *(coordinating with other cabling, water pipes, and waste pipes)*
+- [ ] Reinstall CCTV cameras to their permanent locations
+
+## Fix Up Damaged Room
+- [ ] Complete repair of damaged room
+  - [x] Install lights / switches *(physically fitted; final cabling still pending)*
+    - [ ] Finalize cabling for the lights
+  - [ ] Fix up holes on the walls
+  - [ ] Fix up wall and insulate it where the bearing steel is located:
+    - [ ] Clear out debris and old render
+    - [ ] Cut insulation boards to shape
+    - [ ] Fill in cavity and install insulation board
+    - [ ] Fill in gaps with expanding foam
+    - [ ] Plaster it smooth
+  - [ ] Plaster everything smooth
+  - [ ] Paint over all the fixes with white
+  - [ ] Move office to the second room
+  - [ ] Install shutters
+
+## Master Bedroom *(Master bedroom is a secluded corner of the house that is functional and independen from the rest)*
+- [ ] Plaster over the textured ceiling to smooth it out
+- [ ] Install proper downlights with a dimmer (similar to my room)
+- [ ] Paint ceiling corner piece by wardrobe
+- [ ] Install shutter
+
+## Doors, Ironmongery & Trim Design / Procurement
+- [ ] Design and procure the full internal door package in one go so handles, hinges, latches, locks, keeps, stops, and finishes match:
+  - [ ] 3 upstairs room door leaves and liners
+  - [ ] 1 upstairs sliding bathroom door kit with pocket/liner/frame and matching privacy thumb lock
+  - [ ] 1 downstairs bathroom door leaf and liner
+  - [ ] 1 living room door leaf and liner
+  - [ ] 1 openable glazed French door set between the open plan and cold conservatory, with frame/liner, hinges, handles, latch/keep, catches/stays, draught seals, threshold detail, and matching finish
+  - [ ] Matching hinges, handles, latches, privacy thumb locks, keeps, door stops, screws, and fixings
+  - [ ] Thumb-lock set for the existing master bedroom door
+  - [ ] Thumb-lock sets for Elayla's room and Spencer's room
+  - [ ] Record expected finished floor heights and conservatory threshold detail for ordering; final door undercuts happen after finished floors are installed
+- [ ] Choose matching skirting board and architrave profiles, plus primer/undercoat/topcoat for doors and trim
+- [ ] Choose matching ceiling coving / smooth rounded corner pieces:
+  - [ ] Larger profile for downstairs ceilings
+  - [ ] Slightly smaller profile for upstairs ceilings
+- [ ] Fit matching thumb lock to the existing master bedroom door
+- [ ] Touch up / paint the master bedroom door after fitting the thumb lock if needed
+
+## Electrical Work 1: Design & Rough-In
+- [ ] Electrician visit 1/4: agree supervision scope, rough-in verification plan, consumer-unit plan, final testing/certification scope, and what work I can do myself
+- [ ] Design the electrical and data routes before pulling cables:
+  - [ ] Socket, switch, downlight, ceiling-light, appliance, extractor, fire alarm, and smoke/heat alarm positions by room
+  - [ ] Circuit schedule and consumer unit capacity
+  - [ ] IKEA kitchen electrical requirements:
+    - [ ] Induction hob in the corner of the kitchen area
+    - [ ] High-performance extractor above the induction hob, with agreed duct route, outlet position, isolator, and power feed
+    - [ ] Built-in electric oven and built-in microwave positions, power requirements, and accessible isolation
+    - [ ] Dishwasher, sink/tap area, fridge if used, and other appliance socket/isolation positions
+    - [ ] Kitchen island cabinet layout, island hanging lights, and any island socket feed if required; no water or waste to the island
+    - [ ] Under-cabinet lighting positions, LED driver locations, switching, and cable routes
+    - [ ] Open-plan/kitchen downlight zones and 3-way dimmer switching
+  - [ ] Home cinema, Ethernet, CCTV, and Wi-Fi access point routes
+  - [ ] Placeholder EV car charger route
+- [ ] Mark cable routes and back-box positions on walls/ceilings before drilling, chasing, or pulling cable.
+- [ ] Rough-in the electrical circuits:
+  - [ ] Socket circuit 1
+  - [ ] Socket circuit 2
+  - [ ] Loft light circuit
+  - [ ] Downstairs light circuit upgrade:
+    - [ ] Open-plan downlights with 3-way dimmer switches
+    - [ ] Kitchen island lights
+    - [ ] Under-cabinet lights
+    - [ ] Kitchen extractor fan feed/isolator if the electrician agrees it belongs with this circuit
+  - [ ] Placeholder EV car charger cable run to the kitchen
+  - [ ] Utility room circuit
+  - [ ] Kitchen appliance circuits/feeds:
+    - [ ] Induction hob circuit/feed as specified by the electrician and appliance instructions
+    - [ ] Built-in electric oven circuit/feed as specified by the electrician and appliance instructions
+    - [ ] Built-in microwave circuit/feed or socket as specified by the electrician and appliance instructions
+    - [ ] Dishwasher socket/isolator position accessible after IKEA cabinets are installed
+    - [ ] High-performance extractor socket/feed and isolator
+  - [ ] Permanent fire alarm circuit
+- [ ] Route Ethernet cables — **Note:** Unrelated to certification; these are data cables, but they still need to be routed before insulation/plasterboard closes the voids.
+- [ ] Electrician visit 2/4: have supervising electrician check and photograph floor/ceiling cable routes before floorboards, ceilings, insulation, or boxing hide them
+- [ ] Leave labelled tails/loops for partition-wall sockets, switches, lights, extractor controls, and alarms to be completed after studs are built
+
+## New Downstairs Bathroom *(make functional before old bathroom / stair work)*
+- [ ] Complete this bathroom to a usable state before demolishing the old bathroom/utility area or starting stair work that removes the old bathroom access
+- [ ] Design the new downstairs bathroom layout:
+  - [ ] Bath, toilet, basin, and access-panel positions
+  - [ ] False wall depth and service void
+  - [ ] Towel radiator location and pipe route
+  - [ ] Lighting, mirror, shaver socket, hair dryer, extractor fan, and switching locations
+  - [ ] Tile set-out and finished floor height
+  - [ ] Bath will sit on finished floor tiles, with tiled wall/floor behind and under the bath so no bare concrete is hidden
+- [ ] Complete waste, water, heating, extractor duct, and electrical rough-in before closing walls/ceiling or tiling
+- [ ] Install temporary hot/cold water feeds for the new bathroom so it can become functional before the kitchen-side pipework and whole-house 22mm rebuild are finished
+- [ ] Keep the temporary bathroom feeds accessible and labelled so they can be converted to the final feeds later
+- [ ] Fix bearing steel damage and holes on the ceiling:
+  - [ ] Clear out debris and old render
+  - [ ] Cut insulation boards to shape
+  - [ ] Fill in cavity and install insulation board
+  - [ ] Fill in gaps with expanding foam
+  - [ ] Plaster it smooth
+- [ ] Insulate wall *(needed for service void and sound insulation)*
+- [ ] Build false wall by the end of the bath after the layout and service void are confirmed.
+- [ ] Install downstairs bathroom door liner before plastering/tile returns
+- [ ] Plaster / skim ceiling repairs, wall repairs, and door returns before tiling or painting
+- [ ] Heating:
+  - [ ] Decide what to do with old radiator
+  - [ ] Confirm towel rack size, position, and pipe entry points
+  - [ ] Install pipes for towel rack
+- [ ] Waste pipes (x3 outlets)
+- [ ] Plumbing connections (x3 outlets)
+- [ ] Bathroom electrical/extractor first-fix before tiling:
+  - [ ] Leave labelled tails/openings for downlights + remote-controlled light *(to allow switching from within the bathroom)*
+  - [ ] Leave labelled feed and fixing position for heated mirror
+  - [ ] Install extractor ducting route and leave labelled fan/isolator feed
+  - [ ] Decide whether a shaver socket is needed and leave the correct feed/position if included
+  - [ ] Check regulations for any built-in hair dryer and leave the correct feed/position only if compliant
+- [ ] Tiling:
+  - [ ] Prepare and tile bathroom walls floor-to-ceiling all around:
+    - [ ] Confirm existing plaster is sound, dry, flat, smooth, and not hollow/blown
+    - [ ] Confirm the combined tile + adhesive + grout weight is suitable for plaster/plaster skim; use tile backer board instead if the wall build-up is not suitable
+    - [ ] Remove or mechanically abrade paint in tiled areas so adhesive bonds to a sound mineral surface, not weak paint
+    - [ ] Do not use PVA as a primer for tiling
+    - [ ] Fill dents, cracks, and chases; sand high spots; vacuum dust
+    - [ ] Prime walls with a tile-system-compatible primer if required by the adhesive/tanking manufacturer
+    - [ ] Tank wet areas around the bath/shower, corners, pipe penetrations, and wall/floor junctions before tiling
+    - [ ] Let primer/tanking cure fully before tiling
+    - [ ] Dry-lay / mark tile set-out so cuts, trim, bath edge, window/door returns, and visible corners look intentional
+    - [ ] Tile behind and around the future bath position before installing the bath
+    - [ ] Fit tile trim / edge profiles where needed before or during tiling
+    - [ ] Mix and spread standard-set wall tile adhesive in manageable areas, not fast-set adhesive
+    - [ ] Use the correct notched trowel and back-butter tiles where needed for good coverage, especially in wet areas
+    - [ ] Use spacers / levelling clips as needed and keep adhesive out of grout joints
+    - [ ] Use the wet tile saw for cuts around corners, pipe penetrations, fixtures, and returns
+    - [ ] Let adhesive cure fully before grouting
+    - [ ] Grout with normal grout and clean haze
+    - [ ] Silicone internal corners, bath/shower edges, floor/wall junctions, and changes of plane instead of hard grouting them
+    - [ ] Seal grout if required by the grout/tile system and protect the tiled walls while they cure
+  - [ ] Tile bathroom floor using the same concrete-floor process as the downstairs continuous tile run:
+    - [ ] Test any suspect old tile adhesive / bitumen glue before disturbing it; if asbestos is present or likely, do not sand, grind, or dry scrape it
+    - [ ] Use controlled asbestos-safe removal or encapsulation/overlay method before floor preparation
+    - [ ] Clear the concrete base of loose material, dust, grease, and high spots without damaging hidden services
+    - [ ] Prime the concrete with primer compatible with the self-levelling compound and any remaining sealed adhesive residue
+    - [ ] Pour self-levelling compound and use a spiked roller to remove air and help it flow flat
+    - [ ] Let the levelling compound cure fully before tiling
+    - [ ] Dry-lay the bathroom floor tile set-out so cuts, doorway transition, bath/toilet/basin positions, and grout lines look intentional
+    - [ ] Tile the full floor including the future bath footprint before installing the bath
+    - [ ] Mix and spread standard-set tile adhesive in manageable areas, not fast-set adhesive
+    - [ ] Use the wet tile saw for cuts around walls, pipe penetrations, doorway, and fixtures
+    - [ ] Bed tiles with consistent coverage, spacers, and movement gaps at the perimeter
+    - [ ] Let adhesive cure fully before grouting
+    - [ ] Grout with normal grout, clean haze, seal if required by the grout/tile system, and protect the floor while it cures
+    - [ ] **Important:** Ensure floor tiles in the new downstairs bathroom and old small bathroom/utility area are level with the rest of the downstairs floor tiles.
+- [ ] Install bath:
+  - [ ] Set bath on the finished tiled floor after the wall/floor tiles behind and under it have cured
+  - [ ] Connect waste pipe
+  - [ ] Plumb hot/cold water supply
+  - [ ] Install thermostatic bath/shower fixture
+- [ ] Install toilet:
+  - [ ] Connect waste pipe
+  - [ ] Plumb cold water supply
+- [ ] Install basin:
+  - [ ] Connect waste pipe
+  - [ ] Plumb hot/cold water supply
+- [ ] Install bathroom ceiling coving / rounded corner pieces if compatible with the floor-to-ceiling tile detail
+- [ ] Paint the ceiling *(use proper bathroom-grade moisture-resistant paint)*
+- [ ] Bathroom electrical/extractor second-fix after tiling and ceiling paint:
+  - [ ] Install downlights + remote-controlled light
+  - [ ] Install heated mirror
+  - [ ] Install extractor fan/grille and isolator
+  - [ ] Install shaver socket if included
+  - [ ] Install built-in hair dryer only if the selected compliant model and zone position are confirmed
+- [ ] Install downstairs bathroom door architrave after plastering and tiling returns are complete
+- [ ] Paint downstairs bathroom door liner, architrave, and door leaf
+- [ ] Hang downstairs bathroom door leaf and fit matching hinges, handle, latch, and bathroom thumb lock
+- [ ] Install shower screen on the bath
+- [ ] Confirm the new downstairs bathroom is usable before starting old bathroom / stairwell / utility work
+
+## Preliminary Loft Works
+- [ ] Design loft conversion and upstairs room layout:
+  - [ ] Elayla's room, Spencer's room, Ying's room, landing, and bathroom/WC boundaries
+  - [ ] Bathroom sliding-door pocket and double-wall build-up
+  - [ ] Stair landing/opening, handrail, and headroom constraints
+  - [ ] Radiator, socket, switch, downlight, fire alarm, extractor, and data locations
+- [ ] Confirm shell sign-off before starting internal close-up work
+- [ ] Install wind ties to tie the old ceiling into the new floor joists — **Important:** **Deflection Check**: First make sure that the old ceiling joists are not bowed down. If they are, prop them up first before tying them into the new floor joists!
+- [ ] Route minimum cabling to be covered by insulation *(or run in trunks into the warm roof)*:
+  - [ ] Upstairs lights
+  - [ ] Upstairs mains fire alarm
+  - [ ] Confirm whether an upstairs extractor fan route is required and route cable/ducting before insulation if it is
+- [ ] Route socket cabling into the external walls as necessary
+
+## Heating System Design & Hidden Routes
+- [ ] Finalize the design, routing, and BTU requirements of the heating system before insulation, ceilings, floors, dormer faces, or bathroom walls are closed:
+  - [ ] Confirm radiator/towel-rack positions in every room
+  - [ ] Confirm pipe routes that must run between old joists or through dormer/wall build-ups
+  - [ ] Confirm valve type and access for maintenance
+  - [ ] Confirm which radiator pipes/fixings must be installed before PIR, multifoil, plasterboard, floorboards, or floor tiles hide access
+
+## Upstairs Insulation
+- [ ] Complete loft layout and service-route design
+- [ ] Route first-fix cabling, fire alarm, extractor ducting, and data/CCTV runs that will be hidden
+- [ ] Route only the radiator pipes/fixings that insulation will hide at this stage *(main water system can follow later; Spencer's and Elayla's radiator positions are the key insulation dependency)*
+- [ ] Install radiator studs/fixings and any other hidden fixings before PIR or multifoil covers them
+- [ ] Agree steel-beam condensation and fire-protection details
+- [ ] Photograph hidden services and insulation layers before covering
+- [ ] Insulate steel beams to the agreed condensation and fire-protection detail
+- [ ] Insulate / air-seal gaps around the bottom of the wall using the agreed foam or alternative air-seal method
+- [ ] Insulate the steel beams in the ceiling and the floor beams as much as possible
+- [ ] Insulate the gaps in the warm roof:
+  - [ ] Gaps at the end of the steel beam
+  - [ ] 15mm steel beam insulation
+  - [ ] 15mm padding battens for the flat roof to match the steel beam insulation level
+- [ ] Insulate dormer face after hidden cable routes and radiator pipe/fixing positions are confirmed:
+  - [ ] Gaps at the end of the flat roof above the two windows, between the warm roof and wall plates between rafters.
+  - [ ] Install radiator fixings and studs where needed with pipes coming out of the wall *(since they cannot come from the floor due to the steel beam)*
+  - [ ] Install PIR insulation
+  - [ ] Use expanding foam around both windows
+- [ ] Insulate dormer cheek / gable end (chimney side):
+  - [ ] Install missing external wall section around the chimney and insulate it
+- [ ] Insulate dormer cheek / gable end (kitchen side): — **Important:** Pay particular attention to the bathroom section.
+  - [ ] Install PIR insulation
+  - [ ] Use expanding foam around the bathroom window
+- [ ] Insulate sloped side
+- [ ] Insulate old roof sections — **Warning:** Watch out for condensation risk.
+- [ ] Install multifoil insulation:
+  - [ ] Install multifoil with a 50mm overlap (staple to rafters and studs)
+  - [ ] Install aluminum foil tape on overlaps
+  - [ ] Install battens for plasterboard to screw into
+- [ ] Arrange building control inspection to verify insulation
+
+## Whole-House Water System Design
+- [ ] Keep this section as the wider water-system rebuild; the new downstairs bathroom should already be running from its temporary feeds before kitchen-side pipework is rebuilt
+- [ ] Design the 22mm pipe/branch plan before rebuilding from the stopcock:
+  - [ ] Confirm fixture and appliance locations for kitchen, utility, old bathroom, new downstairs bathroom, upstairs bathroom, garden tap, garage, and boiler
+  - [ ] Confirm waste routes for upstairs WC, downstairs bathroom, kitchen, washing machine, and dryer before floors/walls are closed
+  - [ ] Decide isolation valves and access points before boxing-in or tiling
+- [ ] Mark which water/waste branches must be physically installed while the open-plan ceiling, kitchen, utility, floor, or wall access is open
+
+## Open Plan Room
+- [ ] Design open-plan, IKEA kitchen, pantry, utility, stair, lighting, and radiator layouts before demolition or ceiling closure
+- [ ] Plan heating, water, waste, electrical, extractor, and data routes while the ceiling/floor voids are open
+- [ ] Design the small pantry partition next to the boiler room where the old chimney remnants were:
+  - [ ] Pantry footprint, doorway, shelving depth, access clearance, and finished floor tile line
+  - [ ] Relationship to boiler room access, boiler service clearance, boiler controls, pipework, and flue route
+  - [ ] Pantry light/switch and any socket position before walls are closed
+  - [ ] Skirting, architrave, door/liner, and ventilation detail if needed
+- [ ] Set up and test the temporary kitchen before ordering the skip or starting any kitchen/open-plan demolition:
+  - [ ] Choose a dry, dust-separated location outside demolition and material-carrying routes, with adequate lighting and ventilation
+  - [ ] Install a stable, heat-resistant work surface with safe clearances for a portable induction hob, microwave, kettle, and air fryer
+  - [ ] Have the electrician confirm which fixed sockets/circuits can safely supply the high-load appliances; do not use daisy-chained extensions or run appliances together unless the circuit capacity is confirmed
+  - [ ] Buy and test the portable induction hob with suitable induction-compatible pans
+  - [ ] Move/install the microwave, kettle, and air fryer in the temporary kitchen
+  - [ ] Relocate the fridge/freezer and provide food-preparation space, dry-food storage, a bin, and basic utensil storage before the existing kitchen is disconnected
+  - [ ] Provide a fire blanket and confirm a working nearby smoke/heat alarm
+  - [ ] Confirm the water and washing-up arrangement:
+    - [ ] Use the old bathroom/utility basin while it remains functional, then use the functioning new downstairs bathroom when the old basin is disconnected
+    - [ ] Provide a clean lidded drinking-water container, dedicated washing-up bowl, and drying rack so food equipment does not need to sit directly in a bathroom basin
+  - [ ] Prepare a meal, boil water, use the microwave/air fryer, refrigerate food, and complete washing-up successfully before demolition starts
+  - [ ] Keep the temporary kitchen operational until the permanent kitchen sink, hob, microwave/oven, and fridge are connected and tested
+- [ ] Order 8-yard skip
+- [ ] Demolish kitchen wall and dump in the skip
+- [ ] Demolish/strip out the wall between the conservatory and living room
+- [ ] Remove chimney remnants and dump in the skip
+- [ ] Mark the pantry partition footprint after the chimney remnants are removed and confirm it does not block the IKEA kitchen cabinet, extractor, island, or boiler-room access layout
+- [ ] Remove living room and hallway ceiling — **Note:** Artex needs ridding of. Pipes for heating need to run between the old joists and can only be put in place from below.
+- [ ] Clear the small boiler room:
+  - [ ] Remove shelves and coat hooks
+  - [ ] Protect the combi boiler, pipework, controls, and flue area before dusty work
+  - [ ] Do not disturb boiler or flue connections; use a Gas Safe engineer if anything boiler/flue-related needs moving
+- [ ] Remove wallpaper from the small boiler room
+- [ ] Remove artex ceiling / old ceiling plasterboard from the small boiler room
+- [ ] Remove wallpaper from the open-plan kitchen and living room walls
+- [ ] Remove latex paint from the hallway walls before plastering
+- [ ] Install heating and water pipes where necessary between the old ceiling joists, running perpendicular to the new floor joists
+- [ ] Build the pantry partition before plastering and before the continuous downstairs floor tiling:
+  - [ ] Install sole/head plates, studs, noggins, and door liner/opening
+  - [ ] Route pantry light/switch/socket cabling if included in the design
+  - [ ] Add any shelving/fixing noggins before closing the partition
+  - [ ] Install plasterboard to pantry partition faces
+- [ ] Install living room door liner before final plastering around the opening
+
+## Kitchen Pre-Tiling Prep
+- [ ] Design kitchen remodelling before removing the old kitchen or running services:
+  - [ ] IKEA cabinet layout, tall units, wall units, drawer units, fillers, cover panels, end panels, plinths, handles, and side panels
+  - [ ] Pantry partition position next to the boiler room and how it meets the IKEA kitchen run
+  - [ ] Corner induction hob position and high-performance extractor position above it
+  - [ ] Built-in electric oven and built-in microwave housing position
+  - [ ] Dishwasher position near the sink, with integrated door/front if used
+  - [ ] Sink and tap position
+  - [ ] Kitchen island position, cabinet layout, work surface size, seating/overhang if any, and confirmation that the island has no sink, water, or waste
+  - [ ] Artificial stone worktop choice, edge profile, upstand/splashback decision, sink cut-out, hob cut-out, drainer grooves if wanted, and templating lead time
+  - [ ] Socket, lighting, under-cabinet light, appliance isolation, island hanging-light, and optional island socket-feed locations
+  - [ ] Water, waste, garden tap, and garage branch positions
+  - [ ] Confirm gas hob/oven are permanently replaced by induction hob and electric ovens, with no future cooker gas point retained
+  - [ ] Finished floor/tile set-out, pantry tile line, island fixing requirements, and cabinet plinth height
+  - [ ] Wall tile locations only where required *(splashbacks, sink, hob/extractor area, and visible worktop runs; not whole walls or hidden cabinet areas)*
+- [ ] Complete IKEA kitchen plan before first-fix routes are closed:
+  - [ ] Measure after demolition/chimney removal and pantry footprint marking
+  - [ ] Check wall straightness, corners, ceiling height, window/door clearances, and service voids against IKEA cabinet sizes
+  - [ ] Confirm appliance model dimensions and ventilation requirements for induction hob, extractor, oven, microwave, and dishwasher
+  - [ ] Confirm appliance isolation/socket locations remain accessible after the IKEA cabinets and integrated appliances are installed
+  - [ ] Confirm wall-cabinet fixing zones and add pattresses/noggins where needed before plasterboard/plaster hides the structure
+  - [ ] Export/print the IKEA plan, cabinet list, cover-panel list, and installation drawings for first-fix reference
+- [ ] Order the IKEA kitchen package when the layout and service routes are fixed:
+  - [ ] Cabinets, drawers, hinges/runners, legs, rails, plinths, side panels, cover panels, fillers, handles, and integrated dishwasher front
+  - [ ] Tall housing for built-in oven and built-in microwave
+  - [ ] Sink, tap, waste kit, and dishwasher connection kit if buying through IKEA
+  - [ ] Do not book artificial stone worktop templating until base/tall/island cabinets are installed, fixed, and level
+- [ ] Confirm the temporary kitchen remains operational before removing the old kitchen cabinets, appliances, water, waste, gas, or electrical services
+- [ ] Remove old kitchen cabinets and appliances so the floor can be tiled under the future cabinet footprint
+- [ ] Decommission redundant kitchen cooker gas supply before floor preparation, levelling compound, tiling, or cabinets hide the pipe route:
+  - [ ] Book Gas Safe registered engineer qualified for domestic cooker/pipework work and check their Gas Safe ID before work starts
+  - [ ] Keep the cooker gas supply isolated and do not rely on the old appliance valve as the permanent termination
+  - [ ] Confirm the combi boiler gas supply remains live and unaffected
+  - [ ] Gas Safe engineer visit 1/1: remove or permanently cap the redundant cooker gas branch below finished floor level or at another safe, accessible termination point agreed by the engineer
+  - [ ] Gas Safe engineer leak-tests/pressure-tests the affected gas installation and leaves any certificate, record, or written advice
+  - [ ] Photograph and record the redundant route/termination location before closing the floor or tiling over the area
+- [ ] Cap, protect, or temporarily reroute kitchen water, waste, and electrical services during floor preparation
+- [ ] Rebuild new 22mm water branches from the stopcock while kitchen/open-plan access is open and before plasterboard closure, floor preparation, tiling, or kitchen fitting blocks access:
+  - [ ] Connection to dishwasher
+  - [ ] Connection to kitchen sink
+  - [ ] Decide whether the fridge needs a water feed; install the connection only if the chosen fridge requires it
+  - [ ] Connection to garden tap
+  - [ ] Branch towards garage/garden
+  - [ ] Branch towards boiler
+  - [ ] Branch towards upstairs bathroom
+  - [ ] Branch towards old toilet and washing machine
+  - [ ] Branch towards new downstairs bathroom
+- [ ] First-fix kitchen water, waste, extractor, island feed, appliance circuits, and lighting before floor tiling blocks access:
+  - [ ] Sink hot/cold feeds, sink waste, dishwasher water feed, dishwasher waste, and isolation valves
+  - [ ] Confirm there is no water or waste route to the kitchen island
+  - [ ] Induction hob feed, built-in oven feed, built-in microwave feed/socket, dishwasher socket/isolator, extractor feed/isolator, and any fridge/appliance sockets
+  - [ ] High-performance extractor duct route from the corner hob position to the outside, with access for future maintenance
+  - [ ] Under-cabinet lighting cables, LED driver locations, and switching
+  - [ ] Kitchen island hanging-light cable positions centered on the final island layout
+  - [ ] Open-plan/kitchen downlight positions and switching
+  - [ ] Optional island socket/feed route if wanted, fixed before tiling and cabinet installation
+  - [ ] Photograph and mark all hidden service routes before floor preparation, plastering, tiling, or cabinet installation hides them
+- [ ] Confirm the full kitchen floor tile set-out includes the cabinet, appliance, plinth, island, and pantry footprint so no dirty bare concrete remains hidden underneath
+
+## Open Plan Repairs & Finishes
+- [ ] Fix up holes by the bearing steel:
+  - [ ] **Kitchen Side**:
+    - [ ] Clear out debris and old render
+    - [ ] Cut insulation boards to shape
+    - [ ] Fill in cavity and install insulation board
+    - [ ] Fill in gaps with expanding foam
+    - [ ] Plaster it smooth
+  - [ ] **Boiler Room**:
+    - [ ] Clear out debris and old render
+    - [ ] Cut insulation boards to shape
+    - [ ] Fill in cavity and install insulation board
+    - [ ] Fill in gaps with expanding foam
+    - [ ] Plaster it smooth
+  - [ ] **Living Room (Conservatory Side Corner)**:
+    - [ ] Clear out debris and old render
+    - [ ] Cut insulation boards to shape
+    - [ ] Fill in cavity and install insulation board
+    - [ ] Fill in gaps with expanding foam
+    - [ ] Plaster it smooth
+  - [ ] **Living Room (Right Side of Chimney)**:
+    - [ ] Clear out debris and old render
+    - [ ] Cut insulation boards to shape
+    - [ ] Fill in cavity and install insulation board
+    - [ ] Fill in gaps with expanding foam
+    - [ ] Plaster it smooth
+  - [ ] **Living Room (Left Side of Chimney)**:
+    - [ ] Clear out debris and old render
+    - [ ] Cut insulation boards to shape
+    - [ ] Fill in cavity and install insulation board
+    - [ ] Fill in gaps with expanding foam
+    - [ ] Plaster it smooth
+- [ ] Reinstall plasterboard in the open plan and hallway:
+  - [ ] Reinstall corner pieces
+  - [ ] Plaster screws and joints — **Tip:** If the finish is uneven, plaster the entire ceiling.
+- [ ] Replace small boiler room ceiling plasterboard
+- [ ] Plaster / skim open-plan, pantry partition, hallway wall, ceiling, and door-opening repairs as needed
+- [ ] Plaster / skim small boiler room ceiling and walls
+- [ ] Install downstairs ceiling coving / smooth rounded corner pieces in open-plan room, pantry, hallway, and small boiler room
+- [ ] Paint open-plan kitchen, living room, pantry, hallway, and small boiler room walls and ceilings after plaster has dried
+- [ ] Reinstall small boiler room shelves and coat hooks after painting
+- [ ] Install downstairs lights in living room, hallway, and stairwell
+
+## Heating System Installation
+- [ ] Downstairs heating installation:
+  - [ ] Install new bathroom radiator
+  - [ ] Decide whether to replace the old bathroom radiator; either replace it or record that it is retained/removed
+  - [ ] Install downstairs Radiator 1 (next to fireplace)
+  - [ ] Install downstairs Radiator 2 (next to conservatory entrance)
+  - [ ] Install downstairs Radiator 3 (somewhere in the kitchen area)
+  - [ ] Route radiator branch pipes into the conservatory before downstairs floor preparation or tiling *(in case we convert it to an orangery later)*:
+    - [ ] Confirm the conservatory branch route, pipe size, isolation valves, and capped tail positions
+    - [ ] Pressure-test/check the branch before the route is hidden
+    - [ ] Cap, label, and protect the conservatory tails so levelling compound, tile adhesive, and later door work do not damage them
+    - [ ] Photograph and mark the route before tiling hides it
+  - [ ] Replace all old radiator valves with automatic smart thermostatic valves (like in my room)
+- [ ] Upstairs heating installation:
+  - [ ] Install upstairs bathroom radiator
+  - [ ] Install Elayla's radiator
+  - [ ] Install Spencer's radiator
+  - [ ] Install Ying's radiator
+
+## Old Bathroom / Stairwell / New Utility Room
+- [ ] Design utility area for washing machines before moving the door frame or routing services:
+  - [ ] Washer/dryer stack or side-by-side arrangement
+  - [ ] Basin size and door/dryer clearance
+  - [ ] Extraction route and outlet
+  - [ ] Socket, water, and waste positions
+  - [ ] Finished floor height to match the surrounding tiled floor
+- [ ] Confirm the new downstairs bathroom is functional before starting this section
+- [ ] Plan the upstairs plasterboard delivery before opening the old bathroom ceiling:
+  - [ ] Measure upstairs rooms, landing, stairwell, and bathroom ceiling to confirm plasterboard quantities, board types, and board sizes
+  - [ ] Confirm the old bathroom ceiling opening will allow full-size boards to be lifted upstairs before the stairs are built
+  - [ ] Confirm temporary upstairs storage locations so boards can be stacked flat, kept dry, and spread across suitable joist/support areas without blocking work routes
+- [ ] Remove hallway airing cupboard where the new stairs will start
+- [ ] Demolish the old bathroom wall section where the new stairs will rise
+- [ ] Open a temporary plasterboard route through the old bathroom ceiling after the new downstairs bathroom is functional:
+  - [ ] Isolate/check for hidden cables, pipes, and old services before cutting the ceiling
+  - [ ] Remove enough old bathroom ceiling/plasterboard to pass the large upstairs boards safely
+  - [ ] Make the opening edges safe and protect the old bathroom/utility area while boards are carried through
+  - [ ] Keep the temporary opening available until all large upstairs plasterboards are moved upstairs
+- [ ] Order upstairs plasterboard and boarding materials after the access route and storage plan are confirmed:
+  - [ ] Standard plasterboard for upstairs room walls and ceilings
+  - [ ] Fire-rated plasterboard for landing/stairwell and any protected stair enclosure areas
+  - [ ] Moisture-resistant plasterboard or suitable bathroom ceiling board
+  - [ ] Screws, adhesive/foam if specified, joint tape, beads, skim materials, and any lifting/handling aids
+- [ ] Move and store plasterboards upstairs before the staircase is built:
+  - [ ] Carry the boards through the old bathroom ceiling opening while the stair opening is still unobstructed
+  - [ ] Stack boards flat on bearers or clean supports, keep them dry, and protect corners/edges
+  - [ ] Do not concentrate all board weight in one unsupported area
+  - [ ] Keep bathroom, landing, and room access routes clear enough for first-fix checks and boarding work
+- [ ] Relocate bathroom door frame to the center between the stairs and kitchen wall
+- [ ] Route socket cabling for the washing machine and dryer to under the stairs
+- [ ] Install air extraction system for this small utility
+- [ ] Install new water pipes for toilet, basin, and washing machine
+- [ ] Install waste pipes for washing machine and dryer *(toilet and basin shouldn't change much)*
+- [ ] Ensure tiles in the old downstairs bathroom, now utility area, are at the same level as the rest of the downstairs floor tiles
+- [ ] Wall in the old bathroom window — **Tip:** Evaluate alternative options, such as installing a false window, before walling it in.
+- [ ] Plaster / skim utility walls, ceiling, and door returns before final tiling or painting
+- [ ] Install utility ceiling coving / rounded corner pieces before painting
+
+## Downstairs Tiling Job
+- [ ] Confirm kitchen, pantry, utility, downstairs bathroom, conservatory, and stair designs before tiling
+- [ ] Complete hidden plumbing, heating, electrical, extractor, and data routes below or behind the tiled areas
+- [ ] Confirm conservatory radiator branch pipes/tails are routed, pressure-tested, capped, protected, photographed, and marked before floor preparation starts
+- [ ] Confirm floor heights across kitchen, pantry, conservatory, utility, hallway, bathrooms, and stair base
+- [ ] Confirm the open-plan/conservatory French door threshold, frame line, swing direction, and tile edge detail before levelling or tiling
+- [ ] Complete wet-area substrates/tanking and access panels where needed
+- [ ] Remove downstairs skirting boards before floor preparation:
+  - [ ] Remove skirting from open plan, kitchen, pantry, conservatory, boiler room, utility room, hallway, and stair base where tiles will run
+  - [ ] Label and store any pieces to reuse, or discard if replacing the profile
+  - [ ] Pull nails/screws, scrape adhesive blobs, and clear wall/floor edges
+  - [ ] Photograph/mark any hidden cable or pipe routes exposed by skirting removal
+- [ ] Prepare the full continuous downstairs concrete floor area for tiling *(open plan, kitchen, pantry, conservatory, boiler room, utility room, and hallway)*:
+  - [ ] Test any suspect old tile adhesive / bitumen glue before disturbing it; if asbestos is present or likely, do not sand, grind, or dry scrape it
+  - [ ] Use controlled asbestos-safe removal or encapsulation/overlay method before floor preparation
+  - [ ] Remove loose debris, failed adhesive, dust, grease, paint, and high spots from the concrete without damaging hidden services
+  - [ ] Fill cracks, holes, and chasing defects suitable for self-levelling compound
+  - [ ] Confirm the floor is dry enough for the selected primer, levelling compound, adhesive, and tiles
+- [ ] Prime and level the continuous downstairs floor:
+  - [ ] Prime the concrete with primer compatible with the self-levelling compound and any remaining sealed adhesive residue
+  - [ ] Protect thresholds, drains, pipe penetrations, and edges so levelling compound cannot escape
+  - [ ] Pour self-levelling compound across the full continuous tile area
+  - [ ] Use a spiked roller to remove air and help the levelling compound flow flat
+  - [ ] Check levels across kitchen, pantry, conservatory, boiler room, utility room, hallway, downstairs bathroom threshold, and stair base
+  - [ ] Let the levelling compound cure fully before tiling
+- [ ] Plan the herringbone tile layout before mixing adhesive:
+  - [ ] Confirm the direction and centerline of the herringbone pattern through the continuous space
+  - [ ] Dry-lay enough long-format tiles to check sight lines through the open plan, kitchen, pantry, hallway, utility, boiler room, and conservatory
+  - [ ] Avoid tiny cuts at walls, doorways, thresholds, plinths, island footprint, and visible edges
+  - [ ] Confirm movement gaps at walls, thresholds, and perimeter edges before tiling
+  - [ ] Confirm the kitchen cabinet, appliance, plinth, pantry, and island footprint is included so no dirty bare concrete remains hidden underneath
+- [ ] Cut and install the continuous downstairs floor tiles:
+  - [ ] Set up the wet tile saw and cutting station before adhesive is mixed
+  - [ ] Mix standard-set tile adhesive in small batches; do not use fast-set adhesive for the main floor
+  - [ ] Spread adhesive in manageable areas with the correct notched trowel for the tile size and substrate
+  - [ ] Back-butter long-format tiles where needed to get consistent coverage
+  - [ ] Lay the herringbone pattern from the agreed control lines, using spacers / levelling clips if needed
+  - [ ] Use the wet tile saw for perimeter, doorway, pipe, threshold, and awkward cuts
+  - [ ] Keep adhesive out of grout joints and clean tile faces as you go
+  - [ ] Maintain movement gaps at the perimeter, thresholds, and any required movement-joint locations
+  - [ ] Let the adhesive cure fully before walking heavily or grouting
+- [ ] Grout and finish the continuous downstairs floor:
+  - [ ] Grout with normal grout after the adhesive has cured
+  - [ ] Clean grout haze and check for missed joints, lippage, loose tiles, or hollow spots
+  - [ ] Seal grout if required by the grout/tile system
+  - [ ] Protect the finished floor before kitchen fit-out, stairs, doors, skirting, and remaining works
+- [ ] Record the tiled downstairs finished floor level for stair design, but do not build the stairs until the upstairs full-size plasterboards have been moved upstairs and the pre-stair plasterboard installation is complete *(stairs will sit on top of the tiled downstairs floor)*
+- [ ] Hang living room door leaf after finished floor height is known and trim the undercut if needed
+- [ ] Fit matching hinges, handle, latch, keep, and door stop to the living room door
+
+## Conservatory French Doors
+- [ ] Install the openable glazed French doors between the open plan and cold conservatory after the continuous downstairs floor tiles are cured, grouted, and protected:
+  - [ ] Recheck the finished tiled floor level, threshold line, opening width/height, and swing clearance
+  - [ ] Install the frame/liner plumb and square without damaging the finished floor tiles
+  - [ ] Hang both French door leaves and adjust gaps so they open freely
+  - [ ] Fit hinges, handles, latch/keep, catches/stays, draught seals, and threshold trim
+  - [ ] Seal/caulk frame edges and touch up paint/finish after fitting
+  - [ ] Confirm the doors separate the cold conservatory from the open plan without blocking normal access
+
+## Utility Fit-Out
+- [ ] Install new small space-saving basin so dryer can be opened
+- [ ] Install washing machine and dryer after finished floor and utility services are complete
+
+## Kitchen Fit-Out
+- [ ] Confirm kitchen fit-out can start:
+  - [ ] Downstairs floor tiles are cured, grouted, and protected
+  - [ ] Open-plan kitchen walls/ceiling are plastered and painted where cabinets or lights will block access
+  - [ ] IKEA kitchen delivery is checked against the final cabinet/appliance/cover-panel list
+  - [ ] Artificial stone supplier has appliance, sink, tap, hob, and cabinet drawings ready for templating
+  - [ ] Hidden pipe/cable routes are marked so island and cabinet fixings do not hit services
+- [ ] Install final kitchen water and waste connections rough-ready for cabinets:
+  - [ ] Sink hot/cold feeds and waste
+  - [ ] Dishwasher feed, waste, and accessible isolation
+  - [ ] Garden tap branch
+  - [ ] Garage supply branch
+  - [ ] Confirm again that the kitchen island has no water or waste
+- [ ] Assemble and install the IKEA kitchen cabinets:
+  - [ ] Install wall rails/supports and check walls are flat enough for IKEA units
+  - [ ] Install base cabinets, tall oven/microwave housing, sink cabinet, dishwasher opening, and wall cabinets
+  - [ ] Fit cover panels, end panels, fillers, and side panels needed before worktop templating
+  - [ ] Level, square, clamp, and fix all cabinet runs securely
+  - [ ] Build and fix the kitchen island cabinets in the final marked position, avoiding hidden service routes
+  - [ ] Leave plinths and easily damaged trim off until messy worktop/appliance work is complete
+- [ ] Template the artificial stone worktops after cabinets are fixed and level:
+  - [ ] Confirm sink, tap, induction hob, extractor, oven/microwave housing, dishwasher, overhangs, upstands/splashbacks, and island dimensions
+  - [ ] Confirm hob cut-out is suitable for the corner position and has the required support/clearance
+  - [ ] Confirm sink/tap cut-outs, drainer grooves if wanted, joint positions, edge profile, and any upstand/splashback pieces
+  - [ ] Do not move cabinets after templating
+- [ ] Install artificial stone worktops:
+  - [ ] Protect the finished floor and cabinet faces during delivery and fitting
+  - [ ] Fit kitchen run worktops, island worktop, joints, upstands/splashbacks if chosen, sink cut-out, and hob cut-out
+  - [ ] Confirm overhangs are supported and the island worktop is secure
+- [ ] Install and connect kitchen appliances and fittings after worktops are installed:
+  - [ ] Install sink, tap, trap, waste, and silicone/seal details
+  - [ ] Install dishwasher, connect water/waste/electrical, and fit the integrated front if used
+  - [ ] Install built-in electric oven
+  - [ ] Install built-in microwave
+  - [ ] Install induction hob in the corner worktop cut-out and have the electrician complete the final electrical connection
+  - [ ] Install high-performance extractor above the induction hob, connect ducting/power, and test extraction
+  - [ ] Install any fridge or additional integrated appliances included in the IKEA plan
+- [ ] Kitchen electrical second-fix:
+  - [ ] Install kitchen island hanging lights centered over the final island position
+  - [ ] Install under-cabinet lights, drivers, switching, and trims
+  - [ ] Install/finish open-plan and kitchen downlights
+  - [ ] Fit final sockets, fused spurs/isolators, appliance switches, and any island socket if included
+  - [ ] Test lights, extractor, appliances, and isolation points before closing access panels
+- [ ] Finish IKEA kitchen trim and pantry storage:
+  - [ ] Fit plinths, remaining fillers, cornice/light pelmet if used, handles, shelves, drawers, and internal organisers
+  - [ ] Fit pantry shelving/cabinetry after the pantry walls are painted and floor tiles are protected
+  - [ ] Adjust doors, drawers, hinges, and integrated appliance fronts
+- [ ] Install kitchen wall tiles only where required *(splashbacks, sink, hob/extractor area, and visible worktop runs; not whole walls or hidden cabinet areas)*:
+  - [ ] Confirm final worktop height, cabinet positions, socket positions, sink/tap position, induction hob/extractor position, and visible tile edges before marking out
+  - [ ] Confirm existing plaster is sound, dry, flat, smooth, and not hollow/blown
+  - [ ] Confirm the combined tile + adhesive + grout weight is suitable for plaster/plaster skim; use tile backer board instead if the wall build-up is not suitable
+  - [ ] Remove or mechanically abrade paint in tiled areas so adhesive bonds to a sound mineral surface, not weak paint
+  - [ ] Do not use PVA as a primer for tiling
+  - [ ] Fill dents, cracks, and chases; sand high spots; vacuum dust
+  - [ ] Prime walls with a tile-system-compatible primer if required by the adhesive manufacturer
+  - [ ] Protect worktops, cabinets, sockets, appliances, and the newly tiled floor before tiling
+  - [ ] Dry-lay / mark tile set-out so splashback height, socket cuts, hob/extractor centerline, sink run, artificial stone upstand if used, and visible returns look intentional
+  - [ ] Fit tile trim / edge profiles where needed before or during tiling
+  - [ ] Mix and spread standard-set wall tile adhesive in manageable areas, not fast-set adhesive
+  - [ ] Use the correct notched trowel and back-butter tiles where needed for good coverage
+  - [ ] Use spacers / levelling clips as needed and keep adhesive out of grout joints
+  - [ ] Use the wet tile saw for cuts around sockets, corners, extractor, sink area, and visible returns
+  - [ ] Let adhesive cure fully before grouting
+  - [ ] Grout with normal grout and clean haze
+  - [ ] Silicone worktop/tile junctions, internal corners, and changes of plane instead of hard grouting them
+  - [ ] Seal grout if required by the grout/tile system and protect the tiled walls while they cure
+
+## Upstairs Bathroom Work
+- [ ] Design upstairs toilet / bathroom layout before floorboards, partitioning, or service rough-in:
+  - [ ] Shower, toilet, basin, heated mirror, towel radiator, extractor, shaver socket, and lighting positions
+  - [ ] End-of-room floor-level shower zone with sliding glass separator to create the shower cabinet in the narrow bathroom
+  - [ ] Sliding door pocket, double-wall thickness, and access panels
+  - [ ] Water plumbing
+  - [ ] Bathroom waste
+  - [ ] Extractor ducting and waste condensation water if required
+  - [ ] And electrical routes for lights and extractor and heated mirror hair dryer and shaver finalized
+  - [ ] Timber-floor wetroom build-up: joist stiffness, extra noggins, shower former / falls, shower drain position, tanking system, waterproof board, and trap access details
+  - [ ] Floor tile set-out and floor-to-ceiling wall tile set-out
+  - [ ] Ceiling edge detail for wetroom tiling and smaller upstairs coving / rounded corner pieces
+- [ ] Upstairs floor insulation:
+  - [ ] Make a decision on what insulation to use
+- [ ] Upstairs floorboards:
+  - [ ] Screw and glue down floorboards in dry areas
+  - [ ] Leave or mark the upstairs bathroom shower-former opening, shower waste route, and trap access according to the selected timber-floor wetroom system
+- [ ] Upstairs partitioning walls:
+  - [ ] Confirm bathroom sliding door framing (other doors can be standard)
+  - [ ] Set out openings for 3 upstairs room doors and the upstairs sliding bathroom door
+  - [ ] Install 3 upstairs room door liners before plasterboard
+  - [ ] Install upstairs bathroom sliding door pocket/liner/frame before plasterboard
+  - [ ] Build bathroom double walls (for sound insulation)
+  - [ ] Build kids' rooms double walls (for sound insulation)
+- [ ] Complete partition-wall electrical rough-in after the stud walls and door frames are built:
+  - [ ] Confirm room-by-room socket, data, switch, dimmer, downlight, ceiling-light, radiator-control, and fire-alarm positions before cutting back-box holes
+  - [ ] Install socket, data, light-switch, dimmer, mirror/shaver, extractor-control, and fire-alarm back boxes in the new partitions for Elayla's room, Spencer's room, Ying's room, landing/stairwell, and upstairs bathroom
+  - [ ] Set back-box depth for the final wall finish: plasterboard/skim in dry rooms and tile/backer-board build-up in the bathroom
+  - [ ] Add noggins/pattresses for switch boxes, socket boxes, wall lights/mirror, towel radiator controls, and any heavy fittings before the walls are boarded
+  - [ ] Pull and secure wall cables from the labelled floor/ceiling tails
+  - [ ] Route extractor controls, fire alarm, bathroom mirror/shaver/hair-dryer cables, and lighting switch drops
+  - [ ] Leave labelled cable loops for ceiling lights/downlights and mark their positions before ceiling plasterboard is fixed
+  - [ ] Photograph cable routes before plasterboard or tanking hides them
+- [ ] Electrician visit 3/4: have supervising electrician check partition-wall rough-in before plasterboard, tanking, tiling, or permanent closure
+- [ ] Complete upstairs bathroom first-fix services before any waterproof boards, ceiling boards, tanking, or tiling hide the timber frame:
+  - [ ] Heating / towel rack pipe routes and wall fixings
+  - [ ] Lighting, mirror, shaver, hair-dryer, extractor, and switch/isolator cable positions
+  - [ ] Extractor duct route and outlet
+  - [ ] Hot/cold feeds for shower and basin
+  - [ ] Cold feed for toilet
+  - [ ] Waste route for shower drain, toilet, and basin
+  - [ ] Confirm shower trap access and drain fall before closing the floor
+  - [ ] Photograph joists, noggins, pipes, waste, cables, and fixing positions before boarding
+
+## Electrical Work 2: Rough-In Verification Visits
+- [ ] Treat these as rough-in verification visits, not final certification
+- [ ] Plan electrician verification visits so checks are batched and visits are minimized
+- [ ] Confirm electrician visit 2/4 checked floor/ceiling cable routes before floorboards, ceilings, insulation, or boxing hid them
+- [ ] Confirm electrician visit 3/4 checked partition-wall sockets, switches, lighting drops, extractor controls, fire alarm, bathroom mirror/shaver/hair-dryer cables before plasterboard, tanking, tiling, or permanent closure hid them
+- [ ] Keep photos, route notes, and electrician comments with the circuit schedule for final testing
+
+## Upstairs Plasterboard Before Stair Build
+- [ ] Confirm the new downstairs bathroom is functional, the old bathroom ceiling board route is open, and all large upstairs boards are stored upstairs before releasing stair build
+- [ ] Confirm Elayla's Room, Spencer's Room, Ying's Room, landing, radiator positions, socket/switch/light positions, and storage/furniture assumptions before plasterboard
+- [ ] Pass insulation inspection where required
+- [ ] Confirm electrical, fire alarm, heating, data, extractor, radiator pipe/fixing, upstairs bathroom plumbing/waste, and back-box rough-in is complete and verified before plasterboard
+- [ ] Photograph hidden services, back boxes, noggins, ceiling light loops, downlight positions, and radiator fixings before plasterboard
+- [ ] Prepare upstairs dry rooms and landing for plasterboard:
+  - [ ] Install acoustic insulation in partition walls where required before closing the walls
+  - [ ] Confirm every socket, switch, dimmer, data, fire-alarm, and ceiling-light cable remains labelled and accessible
+  - [ ] Mark downlight and ceiling-light positions so they can be found after ceiling boards and skim
+  - [ ] Keep plasterboard edges supported with studs/noggins and do not bury unsupported board edges
+- [ ] Landing and stairwell plasterboard:
+  - [ ] Install required fire-rated plasterboard to landing/stairwell ceilings, walls, stairwell returns, and protected stair enclosure areas
+  - [ ] Cut plasterboard neatly around socket/switch back boxes, fire-alarm positions, downlight positions, and handrail/guarding fixing points
+- [ ] Elayla's Room plasterboard:
+  - [ ] Install plasterboard to ceiling, sloped ceiling areas, dormer/window returns, knee-wall/storage faces, and all walls
+  - [ ] Cut plasterboard neatly around socket/switch/data back boxes and keep lighting cable loops accessible
+- [ ] Spencer's Room plasterboard:
+  - [ ] Install plasterboard to ceiling, sloped ceiling areas, dormer/window returns, knee-wall/storage faces, and all walls
+  - [ ] Cut plasterboard neatly around socket/switch/data back boxes and keep lighting cable loops accessible
+- [ ] Ying's Room plasterboard:
+  - [ ] Install plasterboard to ceiling, sloped ceiling areas, dormer/window returns, knee-wall/storage faces, and all walls
+  - [ ] Cut plasterboard neatly around socket/switch/data back boxes and keep lighting cable loops accessible
+- [ ] Upstairs bathroom ceiling board:
+  - [ ] Install moisture-resistant plasterboard or suitable bathroom ceiling board after downlight/extractor positions are confirmed
+  - [ ] Cut ceiling openings neatly for downlights and extractor, keeping cable/duct loops accessible
+- [ ] Confirm all full-size upstairs plasterboards are upstairs and installed or safely stored before the staircase is built
+- [ ] Keep the old bathroom ceiling route open only until no more full-size upstairs boards need to pass through it
+
+## Stairs
+- [ ] Confirm loft landing/opening, headroom, rise/going limits, handrail, balustrade, guarding, and Building Control expectations
+- [ ] Confirm downstairs finished floor build-up and upstairs finished floor level, including upstairs carpet/underlay and bathroom tile build-up
+- [ ] Confirm utility layout under the stairs, including washing machine/dryer clearance and service access
+- [ ] Install any under-stair sockets, plumbing, extraction, or data routes before the stair blocks access
+- [ ] Choose a standard paint-grade timber staircase package:
+  - [ ] Straight/turn configuration as allowed by the opening
+  - [ ] Strings, treads, risers, nosings, newel posts, handrail, spindles/balustrade, landing guarding, and understair access details
+  - [ ] Painted timber finish for the stair; do not include the stair treads/risers in the upstairs carpet plan
+  - [ ] Durable floor-grade paint/finish and anti-slip detail for painted treads/nosings
+- [ ] Design/order stairs based on final finished floor levels so the first and last risers work with the tiled downstairs floor and upstairs carpet/tile levels
+- [ ] Prepare stair opening, trimmers, landing fixing points, and wall bearing/fixing points before delivery
+- [ ] Protect the finished downstairs tiles before stair installation
+- [ ] Build/install the stairs *(ensuring there is adequate clearance for the washing machine and dryer underneath)*
+- [ ] Install newel posts, handrail, balustrade/spindles, and landing guarding before the stairs become regular access
+- [ ] Fit temporary protection to treads, risers, strings, newels, and handrail while plaster, bathroom tiling, and upstairs material carrying continue
+- [ ] Defer painted-stair filling, sanding, caulking, priming, and undercoating until dirty upstairs work is complete; leave only protected final topcoat/touch-ups until after carpet if necessary
+- [ ] Install downstairs skirting boards and living room door architraves after kitchen cabinets, island, and stairs are installed
+- [ ] Paint living room door, liner, architraves, and downstairs skirting boards
+
+## Upstairs Built-In Storage
+- [ ] Build storage cabinets by the sloped-side knee wall (mini stud wall) before final upstairs plaster/paint/carpet:
+  - [ ] Confirm access doors, shelving depth, ventilation, and any lighting/socket requirements before closing the framing
+  - [ ] Add framing, noggins, plasterboard, and access panels/doors as needed
+- [ ] Build storage solutions by the old small roof section before final upstairs plaster/paint/carpet:
+  - [ ] Confirm access, insulation/condensation risk, ventilation, and fire/access requirements before closing the area
+  - [ ] Add framing, noggins, plasterboard, and access panels/doors as needed
+- [ ] Confirm all dusty upstairs built-in storage framing and boarding is complete before final upstairs skim, paint, and carpet
+
+## Upstairs Rooms & Landing Finishes
+- [ ] Confirm upstairs plasterboard is installed, fixed securely, and ready for plastering before skim work starts
+- [ ] Landing and stairwell:
+  - [ ] Plaster / skim landing and stairwell walls and ceilings
+  - [ ] Install smaller upstairs ceiling coving / rounded corner pieces
+  - [ ] Paint landing/stairwell ceilings and walls after plaster has dried
+  - [ ] Second-fix landing/stairwell socket, fire alarm, downlights, and 2-way dimmer after painting
+  - [ ] Install landing/stairwell skirting boards and architraves before carpet, leaving normal carpet-fitting clearance
+  - [ ] Fill, sand, caulk, prime, undercoat, and paint landing/stairwell skirting boards and architraves before carpet
+- [ ] Elayla's Room:
+  - [ ] Plaster / skim walls and ceiling
+  - [ ] Install smaller upstairs ceiling coving / rounded corner pieces
+  - [ ] Install window sill
+  - [ ] Paint ceiling and walls after plaster has dried
+  - [ ] Second-fix downlights, dimmer switch, sockets, and any labelled ceiling-light cable after painting
+  - [ ] Install skirting boards and door architrave before carpet, leaving normal carpet-fitting clearance
+  - [ ] Fill, sand, caulk, prime, undercoat, and paint skirting boards and architrave before carpet
+  - [ ] Leave the door leaf off or loose until carpet is fitted and the final undercut is known
+- [ ] Spencer's Room:
+  - [ ] Plaster / skim walls and ceiling
+  - [ ] Install smaller upstairs ceiling coving / rounded corner pieces
+  - [ ] Install window sill
+  - [ ] Paint ceiling and walls after plaster has dried
+  - [ ] Second-fix downlights, dimmer switch, sockets, and any labelled ceiling-light cable after painting
+  - [ ] Install skirting boards and door architrave before carpet, leaving normal carpet-fitting clearance
+  - [ ] Fill, sand, caulk, prime, undercoat, and paint skirting boards and architrave before carpet
+  - [ ] Leave the door leaf off or loose until carpet is fitted and the final undercut is known
+- [ ] Ying's Room:
+  - [ ] Plaster / skim walls and ceiling
+  - [ ] Install smaller upstairs ceiling coving / rounded corner pieces
+  - [ ] Paint ceiling and walls after plaster has dried
+  - [ ] Second-fix downlights, dimmer switch, sockets, and any labelled ceiling-light cable after painting
+  - [ ] Install skirting boards and door architrave before carpet, leaving normal carpet-fitting clearance
+  - [ ] Fill, sand, caulk, prime, undercoat, and paint skirting boards and architrave before carpet
+  - [ ] Leave the door leaf off or loose until carpet is fitted and the final undercut is known
+
+## Upstairs Bathroom Fit-Out
+- [ ] Finish upstairs bathroom ceiling before wall tiling:
+  - [ ] Confirm moisture-resistant plasterboard or suitable bathroom ceiling board is installed and openings are cut neatly for downlights/extractor
+  - [ ] Plaster / skim or joint-finish the bathroom ceiling before tiling reaches the ceiling line
+  - [ ] Paint the bathroom ceiling with bathroom-grade moisture-resistant paint before final fixtures, protecting any finished tile edges
+- [ ] Prepare the timber floor structure for the wetroom tile build-up:
+  - [ ] Confirm joist span, stiffness, and deflection are suitable for tile and wetroom use; add strengthening or get structural advice before tiling if there is bounce
+  - [ ] Do not notch or cut joists for the shower waste/former without approved structural detail
+  - [ ] Fit noggins/supports around the shower drain, shower former edges, board edges, toilet fixings, basin fixings, towel radiator, and sliding glass separator fixing line
+  - [ ] Confirm finished floor height, doorway threshold, landing transition, sliding door clearance, and tile trim before fixing boards
+  - [ ] Install the timber-floor wetroom former at the shower end with the correct falls into the drain
+  - [ ] Install manufacturer-approved tile backer board / decoupling board over the remaining bathroom floor; do not tile directly onto ordinary floorboards, chipboard, or OSB
+  - [ ] Screw/fix boards at the required centres, keep movement gaps where specified, and make the whole floor flat, rigid, clean, and dust-free
+- [ ] Prepare timber-framed bathroom walls for floor-to-ceiling tiling:
+  - [ ] Add studs/noggins for board edges, the shower valve, shower head, glass separator track, towel radiator, basin, mirror, toilet accessories, and any future grab rails
+  - [ ] Install waterproof tile backer board / construction board in the shower zone and tile backer board on all floor-to-ceiling tiled timber-framed walls
+  - [ ] Confirm the chosen wall build-up can carry the combined tile + adhesive + grout weight
+  - [ ] Fix boards with the manufacturer's screws/washers and leave the specified movement gaps at corners, board joints, ceiling, and floor
+  - [ ] Tape and seal board joints, screw heads, corners, pipe penetrations, niches, and wall/floor junctions with the matching tanking system
+- [ ] Tank the upstairs bathroom as a timber wetroom before tiling:
+  - [ ] Use one compatible system for primer, tapes, collars, tanking membrane/liquid, adhesive, grout, and silicone
+  - [ ] Tank the full bathroom floor, the shower former, wall/floor junctions, pipe penetrations, and the shower-end walls floor-to-ceiling
+  - [ ] Tank any other floor-to-ceiling tiled wall areas required by the chosen system, especially around the glass separator and basin splash zones
+  - [ ] Let primer and tanking cure fully before tiling
+  - [ ] Flood-test or controlled leak-test the tanked shower floor if the selected system allows/requires it, and fix any leak before tiling
+- [ ] Set out upstairs bathroom wall and floor tiles before mixing adhesive:
+  - [ ] Confirm the shower floor tile format works with the falls; use mosaics/smaller tiles or planned envelope cuts if larger tiles cannot follow the slope
+  - [ ] Dry-lay / mark the floor tile set-out so the shower drain, glass separator line, doorway threshold, toilet, basin, and visible wall lines look intentional
+  - [ ] Mark floor-to-ceiling wall tile set-out so cuts, trims, window/door returns, shower controls, niches, mirror, basin, and ceiling line look intentional
+  - [ ] Plan tile trims / edge profiles at the doorway, ceiling edge, window/door returns, and exposed glass-separator edge
+- [ ] Tile upstairs bathroom walls floor-to-ceiling:
+  - [ ] Protect the tanked floor and shower former while wall tiling
+  - [ ] Tile from level control lines, leaving the bottom row out until the floor tile height is confirmed
+  - [ ] Avoid screwing temporary battens through tanked wet-area walls; if a fixing is unavoidable, seal it using the tanking-system method
+  - [ ] Mix and spread flexible standard-set wall tile adhesive compatible with the tanking/backer-board system
+  - [ ] Use the correct notched trowel and back-butter tiles where needed for full coverage, especially in the shower zone
+  - [ ] Use spacers / levelling clips as needed and keep adhesive out of grout joints
+  - [ ] Use the wet tile saw for cuts around corners, controls, pipe penetrations, window/door returns, and trims
+  - [ ] Let wall adhesive cure fully before grouting or loading the walls
+- [ ] Tile the upstairs wetroom floor:
+  - [ ] Protect finished wall tiles while working on the floor
+  - [ ] Mix flexible tile adhesive compatible with the tanking/wetroom former system
+  - [ ] Bed floor tiles with full coverage and follow the shower falls cleanly into the drain
+  - [ ] Keep movement gaps at the perimeter, doorway threshold, drain, and changes of plane
+  - [ ] Install the bottom wall tile row after the floor tile level is fixed, leaving a clean silicone gap at the wall/floor junction
+  - [ ] Let floor adhesive cure fully before walking heavily or grouting
+- [ ] Grout, silicone, and protect the upstairs bathroom tiles:
+  - [ ] Grout walls and floor with grout compatible with the flexible timber wetroom system
+  - [ ] Clean haze and check for missed joints, lippage, loose tiles, hollow spots, blocked drain edges, or ponding on the shower floor
+  - [ ] Silicone internal corners, wall/floor junctions, ceiling/tile junction if needed, pipe penetrations, drain edges, and changes of plane instead of hard grouting them
+  - [ ] Seal grout if required by the grout/tile system
+  - [ ] Protect the tiled floor and walls while adhesive, grout, and silicone cure
+- [ ] Install upstairs bathroom final fixtures after tiling has cured:
+  - [ ] Connect and test shower waste
+  - [ ] Plumb hot/cold water to shower and install thermostatic fixture
+  - [ ] Install sliding glass separator / shower screen at the shower end, fixing into prepared structure, avoiding floor fixings where possible, and sealing fixings without compromising the tanking
+  - [ ] Install toilet and connect waste/cold water
+  - [ ] Install small basin and connect waste/hot/cold water
+  - [ ] Install towel radiator
+  - [ ] Install heated mirror
+  - [ ] Install extractor grille/fan trim, isolator, and final lighting fittings
+  - [ ] Install any sliding bathroom door track/guide parts that must be fixed before carpet, but leave final door-leaf hanging/adjustment until landing carpet is fitted
+
+## Upstairs Carpet & Final Upstairs Trim
+- [ ] Confirm carpeted areas are Elayla's Room, Spencer's Room, Ying's Room, and the upstairs landing; exclude the upstairs bathroom and the painted timber stairs
+- [ ] Choose and order upstairs carpet, underlay, gripper rods, door bars, stair/landing edge trim, and bathroom threshold trim after finished floor heights are confirmed
+- [ ] Complete all wet, dusty, or high-risk upstairs work before carpet:
+  - [ ] Bathroom wall/floor tiling, grout, silicone, and final fixture installation complete and cured
+  - [ ] Upstairs plaster fully dry
+  - [ ] Walls, ceilings, coving, architraves, skirting boards, and door liners painted
+  - [ ] Painted timber stair filling, sanding, priming, and undercoating complete
+  - [ ] Any final stair topcoat either complete and cured, or deferred with a plan to fully protect the new carpet during final painting
+- [ ] Prepare upstairs timber floors for carpet:
+  - [ ] Screw down any squeaky or loose boards before underlay hides them
+  - [ ] Punch down raised fixings and remove protruding nails/screws/staples
+  - [ ] Plane/sand high spots only where needed and vacuum dust thoroughly
+  - [ ] Mark or photograph any pipe/cable routes close to walls so carpet gripper nails do not hit hidden services
+  - [ ] Protect the bathroom threshold, bathroom tiles, painted stair edges, and finished downstairs floor before carpet fitting
+- [ ] Fit carpet gripper rods:
+  - [ ] Fit grippers around room perimeters and landing edges, avoiding hidden pipe/cable routes
+  - [ ] Stop grippers correctly at the bathroom tiled threshold, top of the painted stairs, and each bedroom doorway
+  - [ ] Confirm door bars/thresholds will not create a trip hazard
+- [ ] Fit underlay across Elayla's Room, Spencer's Room, Ying's Room, and the upstairs landing
+- [ ] Fit and stretch carpet:
+  - [ ] Fit carpet in Elayla's Room
+  - [ ] Fit carpet in Spencer's Room
+  - [ ] Fit carpet in Ying's Room
+  - [ ] Fit carpet on the upstairs landing
+  - [ ] Trim cleanly to skirting, door frames, bathroom threshold, and the painted stair landing edge
+  - [ ] Install door bars / threshold trims at bedroom doors, bathroom doorway, and landing/stair edge as needed
+- [ ] Finish upstairs doors and final trim after carpet:
+  - [ ] Hang Elayla's door leaf, trim undercut for carpet clearance, and fit matching hinges, handle, latch, thumb lock, keep, and door stop
+  - [ ] Hang Spencer's door leaf, trim undercut for carpet clearance, and fit matching hinges, handle, latch, thumb lock, keep, and door stop
+  - [ ] Hang Ying's door leaf, trim undercut for carpet clearance, and fit matching hinges, handle, latch, keep, and door stop
+  - [ ] Hang/adjust the upstairs bathroom sliding door leaf against the bathroom tile threshold and landing carpet, then fit matching handle/lock hardware
+  - [ ] Complete final painted-stair topcoat/touch-ups if deferred, with the new landing carpet fully masked and protected
+  - [ ] Touch up skirting, architraves, door liners, and door leaves after door fitting
+
+## Electrical Work 3: Electrician Visit 4/4 - Final Consumer Units, Hookup & Testing
+- [ ] Electrician visit 4/4: complete final consumer-unit installation, hookup, testing, and certification:
+  - [ ] Install brand new main house consumer unit
+  - [ ] Connect new circuits into individual modern protective devices *(RCBO/MCB+RCD/RCB arrangement as electrician specifies)*
+  - [ ] Migrate/test retained old circuits into the new consumer unit as appropriate
+  - [ ] Test all new and retained old circuits
+  - [ ] Install smaller garage consumer unit
+  - [ ] Connect and test garage supply/circuit
+  - [ ] Label circuits, breakers, and consumer units clearly
+  - [ ] Certify the final electrical work
+
+## Building Control
+- [ ] Arrange final building control sign-off and certification
